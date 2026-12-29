@@ -1327,6 +1327,7 @@ freewheel.tv, sg1332502, RESELLER
 insticator.com, e2d3e33c-9911-477a-8ae2-f059870c67c0, RESELLER, b3511ffcafb23a32
 
 # vungle
+liftoff.ai,57a9b1c58a987ad67e000050,DIRECT,c107d686becd2d77
 vungle.com, 57a9b1c58a987ad67e000050, DIRECT, c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
